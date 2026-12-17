@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>لأماني ❤️</title>
+<meta name="claude:search" content="A romantic Arabic gift page for Amani. She taps a crimson and gold gift box, soft music-box music starts, and a rose grows slowly from the bottom with leaves, thorns and a layered bloom, followed by a heartfelt Arabic message. Hearts, petals, sparkles and shooting stars drift over a deep burgundy night. Also called a digital rose card or love letter page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#f4d27a;--gold2:#c9953a;--ink:#ffe9ec;--e:cubic-bezier(.22,1,.36,1);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+html,body{height:100%;margin:0}
+body{background:#14030a;color:var(--ink);font-family:'Cairo','Tajawal',sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent;user-select:none}
+#bg{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 65%,#5e0c24 0%,#2b0612 48%,#10020a 100%)}
+#bg::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 60%,rgba(255,80,110,.28),transparent 55%);animation:pulse 6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35;transform:scale(1.08)}}
+#rays{position:fixed;left:50%;top:56%;width:170vmax;height:170vmax;margin:-85vmax 0 0 -85vmax;background:repeating-conic-gradient(rgba(244,210,122,.11) 0 5deg,transparent 5deg 20deg);-webkit-mask:radial-gradient(circle,#000,transparent 55%);mask:radial-gradient(circle,#000,transparent 55%);opacity:0;transition:opacity 4s ease;animation:spin 120s linear infinite}
+body.on #rays{opacity:1}
+@keyframes spin{to{transform:rotate(360deg)}}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+/* ---------- intro + gift ---------- */
+#intro{position:fixed;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;text-align:center;padding:20px;transition:opacity 1.6s ease}
+#intro.hide{opacity:0;pointer-events:none}
+#hello{margin:0;font-family:'Aref Ruqaa','Amiri',serif;font-size:clamp(26px,6.5vw,44px);line-height:1.6;color:var(--gold);text-shadow:0 0 18px rgba(244,210,122,.55);animation:fadeUp 2.6s var(--e) both}
+#tap{margin:0;font-size:18px;color:#ffd9e0;animation:tapP 2.4s ease-in-out infinite}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}}
+@keyframes tapP{50%{opacity:.4}}
+#gift{position:relative;width:170px;height:176px;cursor:pointer;outline:none;animation:bob 4s ease-in-out infinite;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55))}
+@keyframes bob{50%{transform:translateY(-8px)}}
+#gift .box{position:absolute;bottom:0;left:10px;width:150px;height:110px;border-radius:6px 6px 10px 10px;background:linear-gradient(150deg,#e8214c,#7d0a26)}
+#gift .box::before,#gift .lid::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:26px;margin-left:-13px;background:linear-gradient(90deg,#c9953a,#ffe9a0,#c9953a)}
+#gift .box::after{content:"";position:absolute;left:50%;top:-6px;width:120px;height:60px;margin-left:-60px;background:radial-gradient(#ffe9a0,transparent 70%);opacity:0;transition:opacity 1s ease .4s}
+#gift .lid{position:absolute;bottom:104px;left:2px;width:166px;height:42px;border-radius:8px;background:linear-gradient(150deg,#f0295a,#8f0c2b);box-shadow:0 4px 10px rgba(0,0,0,.35);transition:transform 1.8s var(--e),opacity 1.6s ease .5s}
+.bow{position:absolute;left:50%;top:-4px}
+.bow i{position:absolute;top:-32px;width:50px;height:38px;border:9px solid var(--gold);border-radius:50%}
+.bow i:nth-child(1){left:-56px;transform:rotate(-22deg)}
+.bow i:nth-child(2){left:6px;transform:rotate(22deg)}
+.bow b{position:absolute;left:-11px;top:-14px;width:22px;height:22px;border-radius:50%;background:radial-gradient(#ffe9a0,var(--gold2))}
+#gift.open{animation:none}
+#gift.open .lid{transform:translateY(-150px) rotate(-16deg);opacity:0}
+#gift.open .box{opacity:0;transition:opacity 1.6s ease 1.3s}
+#gift.open .box::after{opacity:.9}
+/* ---------- controls ---------- */
+#bar{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:calc(12px + env(safe-area-inset-top,0px)) 12px 0;opacity:0;pointer-events:none;transition:opacity 2s ease}
+body.on #bar{opacity:1;pointer-events:auto}
+.pill{font:600 15px 'Cairo',sans-serif;color:var(--gold);background:rgba(255,255,255,.07);border:1px solid rgba(244,210,122,.45);border-radius:999px;padding:8px 16px;cursor:pointer;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:background .4s,opacity .4s}
+.pill:hover,.pill:focus-visible{background:rgba(244,210,122,.2);outline:none}
+.pill.off{opacity:.55;text-decoration:line-through}
+/* ---------- stage ---------- */
+#stage{position:fixed;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;padding:calc(64px + env(safe-area-inset-top,0px)) 18px calc(20px + env(safe-area-inset-bottom,0px));overflow-y:auto;opacity:0;pointer-events:none;transition:opacity 2s ease}
+body.on #stage{opacity:1;pointer-events:auto}
+#stage::before,#stage::after{content:"";flex:1 0 0}
+#rose{flex:none;height:min(54vh,500px);height:min(54dvh,500px);width:auto;max-width:100%;overflow:visible}
+#msg{flex:none;text-align:center;max-width:560px;margin-top:4px}
+#msg>*{opacity:0;transform:translateY(18px);filter:blur(4px);transition:opacity 2.2s ease var(--d),transform 2.2s var(--e) var(--d),filter 2.2s ease var(--d)}
+#msg.show>*{opacity:1;transform:none;filter:none}
+#msg h1{margin:0 0 8px;font:700 clamp(30px,7vw,48px)/1.4 'Aref Ruqaa','Amiri',serif;color:var(--gold);text-shadow:0 0 22px rgba(244,210,122,.6)}
+#msg p{margin:0 0 6px;font:400 clamp(17px,4.4vw,23px)/1.9 'Amiri',serif;text-shadow:0 0 14px rgba(255,120,150,.5)}
+#msg .sig{margin-top:10px;color:var(--gold);font-family:'Aref Ruqaa','Amiri',serif;font-size:clamp(18px,4.6vw,24px)}
+/* ---------- rose animation (starts when #rose gets .play) ---------- */
+#aura,#halo{opacity:0}
+.play #aura{animation:fade 2s ease forwards,br 5s ease-in-out 2s infinite}
+.play #halo{animation:fade 3.2s ease 5s forwards,br 6s ease-in-out 8.4s infinite}
+@keyframes fade{to{opacity:1}}
+@keyframes br{0%,100%{opacity:1}50%{opacity:.55}}
+#stem,#spi{stroke-dasharray:var(--L);stroke-dashoffset:var(--L)}
+.play #stem{animation:draw 3.8s cubic-bezier(.4,0,.2,1) .8s forwards}
+.play #spi{animation:draw 2.4s ease 8.4s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.lf,.th,.sp,.pt{opacity:0;transform-box:fill-box}
+.play .lf{transform-origin:0 50%;animation:unf 2.2s var(--e) both}
+.play .th{transform-origin:0 50%;animation:unf 1.2s var(--e) both}
+.play .sp{transform-origin:50% 0;animation:unf 2s var(--e) both}
+.play .pt{transform-origin:50% 100%;animation:unf 2.6s var(--e) both}
+@keyframes unf{from{opacity:0;transform:scale(.04)}50%{opacity:1}to{opacity:1;transform:scale(1)}}
+#plant.sway{transform-origin:150px 548px;animation:sway 8s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-1.4deg)}50%{transform:rotate(1.4deg)}}
+@media (prefers-reduced-motion:reduce){#rays,#bg::after,#gift{animation:none}}
+</style>
+</head>
+<body>
+<div id="bg"></div><div id="rays"></div><canvas id="fx"></canvas>
+
+<div id="bar">
+  <button class="pill" id="bMusic" aria-pressed="true">موسيقى</button>
+  <button class="pill" id="bRain">مطر قلوب</button>
+  <button class="pill" id="bReplay">إعادة العرض</button>
+</div>
+
+<section id="intro">
+  <p id="hello"></p>
+  <div id="gift" role="button" tabindex="0" aria-label="افتحي الهدية">
+    <div class="lid"><div class="bow"><i></i><i></i><b></b></div></div>
+    <div class="box"></div>
+  </div>
+  <p id="tap"></p>
+</section>
+
+<main id="stage">
+  <svg id="rose" viewBox="0 0 300 560" aria-hidden="true">
+    <defs>
+      <linearGradient id="pBack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b01c3f"/><stop offset="1" stop-color="#4a0618"/></linearGradient>
+      <linearGradient id="pOut" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8294f"/><stop offset="1" stop-color="#6a0921"/></linearGradient>
+      <linearGradient id="pMid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5456b"/><stop offset="1" stop-color="#8a0e2b"/></linearGradient>
+      <linearGradient id="pIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7596"/><stop offset="1" stop-color="#b01339"/></linearGradient>
+      <linearGradient id="leafG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1b6b3a"/><stop offset="1" stop-color="#46b56b"/></linearGradient>
+      <radialGradient id="haloG"><stop offset="0" stop-color="#ffd98a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+      <radialGradient id="auraG"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".75"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <ellipse id="aura" cx="150" cy="545" rx="130" ry="30" fill="url(#auraG)"/>
+    <circle id="halo" cx="150" cy="165" r="140" fill="url(#haloG)"/>
+    <g id="plant">
+      <path id="stem" d="M150 548C150 480 136 420 148 360S160 270 150 222" fill="none" stroke="#2a8449" stroke-width="7" stroke-linecap="round"/>
+      <g id="decor"></g><g id="sepals"></g><g id="bloom" transform="translate(150,218)"></g>
+    </g>
+  </svg>
+  <div id="msg"></div>
+</main>
+
+<script>
+/* ==========================================================
+   ✏️ عدّلي/عدّل الرسائل هنا (EDIT ALL ARABIC TEXT HERE)
+   ========================================================== */
+const CONFIG={
+  intro:"شيء صغير معمول ليكِ يا أماني…",   // الرسالة الصغيرة في الشاشة الأولى
+  tap:"افتحي الهدية",                        // نص زر الفتح
+  title:"إلى أماني",                         // عنوان الرسالة بعد التفتّح
+  lines:[                                     // أسطر الرسالة (تظهر بالتتابع)
+    "اسمكِ «أماني»، وأنتِ فعلًا أجمل الأماني التي تحققت في حياتي.",
+    "معكِ يصير الوقت أبطأ وأجمل، ويصير القلب أهدأ.",
+    "هذه الوردة تكبر ببطء كما يكبر حبّي لكِ كل يوم،",
+    "وستبقى تتفتّح لكِ ما دمتُ أنا ❤️"
+  ],
+  sign:"— بكل ما في القلب من حب"            // التوقيع
+};
+
+const NS="http://www.w3.org/2000/svg",$=s=>document.querySelector(s);
+const mk=(p,t,a={})=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
+const R=(a,b)=>a+Math.random()*(b-a),pick=a=>a[Math.random()*a.length|0];
+
+/* ---------- texts ---------- */
+$("#hello").textContent=CONFIG.intro;$("#tap").textContent=CONFIG.tap;
+$("#msg").innerHTML=`<h1 style="--d:0s">${CONFIG.title}</h1>`+CONFIG.lines.map((l,i)=>`<p style="--d:${1.2+i*1.5}s">${l}</p>`).join("")+`<div class="sig" style="--d:${1.2+CONFIG.lines.length*1.5}s">${CONFIG.sign}</div>`;
+
+/* ---------- build the rose ---------- */
+const rose=$("#rose"),plant=$("#plant"),stem=$("#stem"),SL=stem.getTotalLength();stem.style.setProperty("--L",SL);
+const dec=$("#decor");
+[.1,.22,.34,.46,.58,.7,.82].forEach((t,i)=>{ // leaves unfold as the stem reaches them
+  const p=stem.getPointAtLength(SL*t),s=i%2?1:-1,d=(1.1+t*3.4).toFixed(2),k=(1.15-.5*t).toFixed(2);
+  const g=mk(dec,"g",{transform:`translate(${p.x},${p.y}) rotate(${s>0?-28:-152}) scale(${k})`});
+  const f=mk(g,"g",{class:"lf",style:`animation-delay:${d}s`});
+  mk(f,"path",{d:"M0 0C16-15 50-17 72 0 50 17 16 15 0 0Z",fill:"url(#leafG)"});
+  mk(f,"path",{d:"M4 0C25-2 48-2 68 0",stroke:"#bff0cc","stroke-opacity":.5,"stroke-width":1,fill:"none"});
+});
+[.17,.3,.43,.56,.68].forEach((t,i)=>{ // thorns
+  const p=stem.getPointAtLength(SL*t),s=i%2?-1:1;
+  const g=mk(dec,"g",{transform:`translate(${p.x},${p.y}) rotate(${s>0?-35:-145})`});
+  mk(g,"path",{class:"th",d:"M0 0L12-2 0-7Z",fill:"#2d7a45",style:`animation-delay:${(1.3+t*3.4).toFixed(2)}s`});
+});
+[-62,-32,0,32,62].forEach((a,i)=>{ // sepals / calyx
+  const g=mk($("#sepals"),"g",{transform:`translate(150,222) rotate(${a})`});
+  mk(g,"path",{class:"sp",d:"M0 0C-10 8-14 30-4 50 3 34 7 14 0 0Z",fill:"url(#leafG)",style:`animation-delay:${4.5+i*.2}s`});
+});
+const bl=$("#bloom"),pet=(l,w)=>`M0 0C${-w} ${-.15*l} ${-1.1*w} ${-.8*l} ${-.35*w} ${-l}Q0 ${-1.07*l} ${.35*w} ${-l}C${1.1*w} ${-.8*l} ${w} ${-.15*l} 0 0Z`;
+[[[-58,-20,20,58],96,40,"pBack",5],[[-74,-42,-10,22,54],90,44,"pOut",5.7],[[-48,-18,14,44],74,36,"pMid",6.6],[[-26,0,26],58,30,"pIn",7.4],[[-10,12],40,22,"pIn",8]]
+.forEach(([as,l,w,f,d])=>as.forEach((a,i)=>{ // outer → middle → inner petals, layer by layer
+  const g=mk(bl,"g",{transform:`rotate(${a})`});
+  mk(g,"path",{class:"pt",d:pet(l,w),fill:`url(#${f})`,stroke:"rgba(255,200,210,.28)","stroke-width":.8,style:`animation-delay:${d+i*.2}s`});
+}));
+mk(bl,"ellipse",{class:"pt",cx:0,cy:-54,rx:15,ry:22,fill:"url(#pIn)",style:"animation-delay:8.3s"});
+let sd="";for(let a=0;a<13.2;a+=.25){const r=a*1.05;sd+=(a?"L":"M")+(r*Math.cos(a)).toFixed(1)+" "+(-56+r*Math.sin(a)*1.25).toFixed(1)}
+const spi=mk(bl,"path",{id:"spi",d:sd,fill:"none",stroke:"#6a0720","stroke-width":1.6,"stroke-linecap":"round"});spi.style.setProperty("--L",spi.getTotalLength());
+
+let swayT,msgT;
+function play(){ // slow replay of the whole growth (~9s) then the message
+  clearTimeout(swayT);clearTimeout(msgT);
+  rose.classList.remove("play");plant.classList.remove("sway");$("#msg").classList.remove("show");
+  void rose.getBoundingClientRect();rose.classList.add("play");
+  msgT=setTimeout(()=>$("#msg").classList.add("show"),8800);
+  swayT=setTimeout(()=>plant.classList.add("sway"),9000);
+}
+
+/* ---------- particles on canvas ---------- */
+const cv=$("#fx"),cx=cv.getContext("2d");let W,H,D;
+function size(){D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D;cx.setTransform(D,0,0,D,0,0)}
+addEventListener("resize",size);size();
+const P=[],HC=["#ff4d73","#ff8fa8","#e0123f","#ffb3c1"],PC=["#c0123a","#e0264f","#9d0f2f","#ff5a7e"],GC=["#fff1b8","#f4d27a","#ffe08a"];
+function mkp(t,x,y,vx,vy,o={}){const p={t,x,y,vx,vy,s:R(6,14),r:R(0,6.28),vr:R(-1.5,1.5),g:0,d:0,sw:0,life:R(4,7),ph:R(0,6.28),c:pick(t=="h"?HC:t=="p"?PC:GC),...o};p.max=p.life;if(P.length<700)P.push(p)}
+function burst(x,y,n=34){for(let i=0;i<n;i++){const a=R(0,6.28),v=R(120,430),t=i%5<2?"h":i%5<4?"p":"s";mkp(t,x,y,Math.cos(a)*v,Math.sin(a)*v-120,{g:t=="s"?30:190,d:1.6,life:R(2,4.5),s:t=="s"?R(3,7):R(6,14)})}}
+function rain(){for(let w=0;w<5;w++)setTimeout(()=>{for(let i=0;i<34;i++){const t=pick(["h","h","p","s"]),vy=R(110,260);mkp(t,R(0,W),R(-60,-10),R(-20,20),vy,{life:(H+80)/vy,sw:R(10,30),s:t=="s"?R(3,6):R(7,15)})}},w*800)}
+let last=performance.now(),nextM=4;
+function tick(n){
+  const dt=Math.min(.05,(n-last)/1e3);last=n;cx.clearRect(0,0,W,H);
+  if(Math.random()<dt*2.2){const vy=R(28,55);mkp("p",R(0,W),-20,R(-15,15),vy,{life:(H+60)/vy,sw:R(10,26),s:R(5,10)})}
+  if(Math.random()<dt*1.3){const vy=R(25,55);mkp("h",R(0,W),H+20,0,-vy,{life:(H+60)/vy,sw:R(10,24),s:R(6,12)})}
+  if(Math.random()<dt*6)mkp("s",R(0,W),R(0,H),0,0,{life:R(1.5,3.5),s:R(2,5)});
+  if((nextM-=dt)<0){nextM=R(6,11);mkp("m",R(W*.35,W),R(0,H*.3),-R(500,780),R(200,340),{life:1.1})}
+  for(let i=P.length-1;i>=0;i--){
+    const p=P[i];p.life-=dt;if(p.life<=0){P[i]=P[P.length-1];P.pop();continue}
+    p.x+=p.vx*dt+(p.sw?Math.sin(p.ph)*p.sw*dt:0);p.y+=p.vy*dt;p.vy+=p.g*dt;
+    if(p.d){p.vx*=1-p.d*dt;p.vy*=1-p.d*dt*.5}
+    p.r+=p.vr*dt;p.ph+=dt*(p.t=="s"?4:2);
+    let al=Math.min(1,(p.max-p.life)/.4,p.life/.8);
+    if(p.t=="m"){const tx=p.x-p.vx*.16,ty=p.y-p.vy*.16,g=cx.createLinearGradient(p.x,p.y,tx,ty);g.addColorStop(0,`rgba(255,246,210,${al})`);g.addColorStop(1,"rgba(255,246,210,0)");cx.strokeStyle=g;cx.lineWidth=2.2;cx.lineCap="round";cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(tx,ty);cx.stroke();continue}
+    cx.save();cx.translate(p.x,p.y);cx.fillStyle=p.c;const s=p.s;
+    if(p.t=="s"){al*=.55+.45*Math.sin(p.ph);cx.globalAlpha=al*.18;cx.beginPath();cx.arc(0,0,s*1.8,0,6.3);cx.fill();cx.globalAlpha=al;cx.beginPath();cx.moveTo(0,-s);cx.quadraticCurveTo(0,0,s,0);cx.quadraticCurveTo(0,0,0,s);cx.quadraticCurveTo(0,0,-s,0);cx.quadraticCurveTo(0,0,0,-s);cx.fill()}
+    else if(p.t=="h"){cx.globalAlpha=al*.9;cx.rotate(Math.sin(p.ph)*.4);cx.beginPath();cx.moveTo(0,s*.35);cx.bezierCurveTo(-s,-s*.3,-s*.5,-s,0,-s*.45);cx.bezierCurveTo(s*.5,-s,s,-s*.3,0,s*.35);cx.fill()}
+    else{cx.globalAlpha=al*.9;cx.rotate(p.r);cx.scale(Math.abs(Math.cos(p.ph)*.8)+.2,1);cx.beginPath();cx.moveTo(0,-s);cx.bezierCurveTo(s*.9,-s*.5,s*.7,s*.7,0,s);cx.bezierCurveTo(-s*.7,s*.7,-s*.9,-s*.5,0,-s);cx.fill()}
+    cx.restore();
+  }
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+
+/* ---------- soft music box (Web Audio, no files) ---------- */
+let AC,MG,on=false,nextT=0;
+const CH=[[57,60,64],[53,57,60],[48,52,55],[55,59,62]],AR=[0,1,2,1,2,1,2,1],ST=.46,
+ML=[[81,0,79,0,76,0,79,0],[77,0,76,0,72,0,77,0],[79,0,76,0,72,0,76,0],[74,0,76,0,79,0,0,0]];
+function ini(){if(AC)return;AC=new(window.AudioContext||window.webkitAudioContext)();MG=AC.createGain();MG.gain.value=0;
+  const d=AC.createDelay(),f=AC.createGain(),l=AC.createBiquadFilter();d.delayTime.value=.36;f.gain.value=.33;l.type="lowpass";l.frequency.value=2400;
+  MG.connect(AC.destination);MG.connect(d);d.connect(l);l.connect(f);f.connect(d);l.connect(AC.destination);
+  nextT=AC.currentTime+.1;setInterval(()=>{if(on&&AC.state=="running"&&nextT-AC.currentTime<2)bars()},400)}
+function nt(m,t,v){const f=440*2**((m-69)/12),g=AC.createGain();g.connect(MG);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+2.2);
+  [[f,1],[f*4,.12]].forEach(([q,k])=>{const o=AC.createOscillator(),h=AC.createGain();o.frequency.value=q;h.gain.value=k;o.connect(h);h.connect(g);o.start(t);o.stop(t+2.3)})}
+function bars(){for(let b=0;b<4;b++)for(let i=0;i<8;i++){const t=nextT+(b*8+i)*ST;nt(CH[b][AR[i]]+12,t,.09);if(ML[b][i])nt(ML[b][i],t,.16)}nextT+=32*ST}
+function setMusic(v){on=v;ini();$("#bMusic").classList.toggle("off",!v);$("#bMusic").setAttribute("aria-pressed",v);
+  if(v){AC.resume();MG.gain.setTargetAtTime(.6,AC.currentTime,.4);if(nextT<AC.currentTime)nextT=AC.currentTime+.1;if(nextT-AC.currentTime<2)bars()}
+  else{MG.gain.setTargetAtTime(0,AC.currentTime,.3);setTimeout(()=>{if(!on)AC.suspend()},1400)}}
+
+/* ---------- interactions ---------- */
+const gift=$("#gift");let opened=false;
+function openGift(){
+  if(opened)return;opened=true;gift.classList.add("open");setMusic(true);
+  const r=gift.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+40;
+  burst(x,y,110);setTimeout(()=>burst(x,y,50),600);
+  for(let i=0;i<4;i++)setTimeout(()=>mkp("m",R(W*.4,W),R(0,H*.3),-R(500,750),R(220,340),{life:1.1}),i*350);
+  setTimeout(()=>$("#intro").classList.add("hide"),2600);
+  setTimeout(()=>{document.body.classList.add("on");play()},3200);
+}
+gift.addEventListener("click",openGift);
+gift.addEventListener("keydown",e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();openGift()}});
+document.addEventListener("pointerdown",e=>{if(e.target.closest("button,#gift"))return;burst(e.clientX,e.clientY,30)});
+$("#bMusic").onclick=()=>setMusic(!on);
+$("#bRain").onclick=rain;
+$("#bReplay").onclick=play;
+</script>
+</body>
+</html>
